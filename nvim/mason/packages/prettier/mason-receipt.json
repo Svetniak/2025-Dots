@@ -1,0 +1,1 @@
+{"secondary_sources":[],"schema_version":"1.1","links":{"opt":{},"share":{},"bin":{"prettier":"node_modules/.bin/prettier"}},"metrics":{"start_time":1746907768867,"completion_time":1746907774248},"primary_source":{"id":"pkg:npm/prettier@3.5.3","type":"registry+v1"},"name":"prettier"}
